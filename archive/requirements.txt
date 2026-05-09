@@ -59,7 +59,7 @@ macholib @ file:///System/Volumes/Data/SWE/Apps/DT/BuildRoots/BuildRoot8/ActiveB
 Markdown==3.4.1
 MarkupSafe==2.1.1
 matplotlib-inline==0.1.6
-mistune==2.0.4
+mistune==3.2.1
 murmurhash==1.0.8
 nbclient==0.6.8
 nbconvert==7.17.1
